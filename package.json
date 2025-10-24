@@ -1,0 +1,20 @@
+{
+  "name": "flightbooking",
+  "version": "1.0.0",
+  "description": "A basic started boilerplate project for node",
+  "license": "ISC",
+  "author": "Magni",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "http-status-codes": "^2.3.0",
+    "nodemon": "^3.1.10",
+    "winston": "^3.18.3",
+    "winston-daily-rotate-file": "^5.0.0"
+  }
+}
